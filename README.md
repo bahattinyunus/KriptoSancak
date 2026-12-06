@@ -192,3 +192,7 @@ KriptoSancak bir topluluk sancağıdır. Bu sancağı daha ileriye taşıyabilir
 <p align="center">
   <i>"Gelecek, onu şifreleyenlerin elindedir."</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
